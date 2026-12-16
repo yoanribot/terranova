@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { getLegalPages } from "@/lib/content";
 import siteRoutes from "@/site/routes.json";
 
 const siteUrl =
@@ -11,13 +10,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .sort((a, b) => (a === "/" ? -1 : b === "/" ? 1 : a.localeCompare(b)))
     .map(path => ({ url: new URL(path, siteUrl).toString() }));
 
-  const legalPages = getLegalPages().map(({ slug }) => ({
-    url: new URL(`/terminos/${slug}/`, siteUrl).toString(),
-  }));
-
   return [
     ...pages,
-    ...["/informacion-editorial/", "/terminos/"].map(path => ({ url: new URL(path, siteUrl).toString() })),
-    ...legalPages,
+    { url: new URL("/informacion-editorial/", siteUrl).toString() },
   ];
 }

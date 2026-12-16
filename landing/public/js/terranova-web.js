@@ -35,7 +35,7 @@
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "granted" });
     window.gtag("js", new Date());
-    window.gtag("config", GA_ID, { anonymize_ip: true });
+    window.gtag("config", GA_ID, { cookie_expires: 180 * 24 * 60 * 60, cookie_update: false, allow_google_signals: false, allow_ad_personalization_signals: false });
     var s = document.createElement("script");
     s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA_ID);
     document.head.appendChild(s);
@@ -108,6 +108,7 @@
         p.maps = true; apply(save(p));
       });
     });
+    document.querySelectorAll("[data-ck-open]").forEach(function (b) { b.addEventListener("click", function () { openBanner(true); }); });
     // Enlace para cambiar la elección, en el pie
     var nav = document.querySelector(".flegal nav");
     if (nav) {

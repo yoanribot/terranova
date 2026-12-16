@@ -16,7 +16,7 @@ const contactSchema = z.object({
   website: z.string().max(200).optional(),
 });
 
-const DEFAULT_RECIPIENTS = "y.ribot13@gmail.com";
+const DEFAULT_RECIPIENTS = "terranovadental573@gmail.com";
 
 function escapeHtml(value: string) {
   return value
