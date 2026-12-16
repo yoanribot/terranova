@@ -30,3 +30,6 @@ https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt
 Las licencias SIL Open Font License se distribuyen sin modificar junto a las
 fuentes. Las referencias anteriores documentan la procedencia; el navegador
 carga únicamente los archivos locales indicados en app/fonts.css.
+
+Lora (400 y 600, latin y latin-ext) para las páginas nuevas: paquete @fontsource/lora 5.3.1
+(https://fontsource.org/fonts/lora), licencia SIL OFL en Lora-OFL.txt. Se cargan desde /fonts/web-fonts.css.

@@ -9,10 +9,8 @@ import "@fortawesome/fontawesome-svg-core/styles.css";
 import { getMetadata, getServices } from "@/lib/content";
 import { LocationSection } from "@/types/data";
 import GoogleAnalytics from "@/components/GoogleAnalytics/GoogleAnalytics";
-import GoogleAdsense from "@/components/GoogleAdsense/GoogleAdsense";
 import GoogleConsentMode from "@/components/GoogleConsentMode/GoogleConsentMode";
 import ConsentProvider from "@/components/CookieConsent/ConsentProvider";
-import { isPracticalService } from "@/lib/service-categories";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faWhatsapp } from "@fortawesome/free-brands-svg-icons";
 import { generateSEOMetadata, viewport } from "@/app/generateSEOMetadata";
@@ -41,7 +39,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <ConsentProvider gaId={process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS?.trim() || ""} advertisingAvailable={process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true" && process.env.NEXT_PUBLIC_GOOGLE_CMP_READY === "true" && /^ca-pub-\d{16}$/.test(process.env.NEXT_PUBLIC_ADSENSE_CLIENT?.trim() || "")}>
         <a href="#main-content" className="skip-link">Saltar al contenido</a>
         {process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS ? <GoogleAnalytics ga_id={process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS} /> : null}
-        <GoogleAdsense eligiblePaths={["/", ...getServices().filter(page => !isPracticalService(page.slug)).map(page => `/servicios/${page.slug}`)]} />
         <Header title={title} />
         <main id="main-content" tabIndex={-1}>
           {children}
