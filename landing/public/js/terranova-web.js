@@ -67,7 +67,11 @@
     + ".mapa-diferido{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;height:290px;background:#EEF4F4;color:#3E5E60;text-align:center;padding:20px;font-size:14px}"
     + ".mapa-diferido button{font:inherit;font-weight:600;border:0;border-radius:999px;background:#14858A;color:#fff;padding:10px 18px;cursor:pointer}"
     + ".tn-form-msg{margin-top:12px;font-size:14px;border-radius:10px;padding:10px 12px}.tn-form-msg.ok{background:#E7F4F4;color:#0F6E73}.tn-form-msg.err{background:#FDECEC;color:#9B2C2C}"
-    + ".flegal .tn-ck-open{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer}.flegal .tn-ck-open:hover{color:#fff}";
+    + ".flegal .tn-ck-open{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer}.flegal .tn-ck-open:hover{color:#fff}"
+    /* Botón flotante de WhatsApp (el mismo de la web anterior); se oculta mientras está abierto el aviso de cookies */
+    + ".tn-wa{position:fixed;right:1.25rem;bottom:1.25rem;z-index:45;display:flex;align-items:center;justify-content:center;gap:.6rem;background:#285d3d;color:#fff;min-height:52px;padding:.75rem 1.1rem;border:2px solid #f7f5ef;border-radius:99px;box-shadow:0 4px 18px #19372d26;font:600 .75rem/1 Manrope,system-ui,sans-serif;text-decoration:none}"
+    + ".tn-wa svg{width:22px;height:22px;flex:none}.tn-wa:hover{background:#1c4a2e;color:#fff}body:has(.tn-ck) .tn-wa{visibility:hidden}"
+    + "@media(max-width:600px){.tn-wa{width:50px;height:50px;padding:0;right:.9rem;bottom:.9rem}.tn-wa span{display:none}}@media print{.tn-wa{display:none}}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
   var banner = null;
@@ -117,9 +121,21 @@
       b.addEventListener("click", function () { openBanner(true); });
       nav.appendChild(b);
     }
+    addWhatsApp();
     var p = read();
     if (p) apply(p); else openBanner(false);
     initForm();
+  }
+
+  /* ---------- Botón flotante de WhatsApp ---------- */
+  function addWhatsApp() {
+    if (document.querySelector(".tn-wa")) return;
+    var a = document.createElement("a");
+    a.className = "tn-wa"; a.href = "https://wa.me/34659376232";
+    a.target = "_blank"; a.rel = "noopener noreferrer";
+    a.setAttribute("aria-label", "Contactar con Terranova por WhatsApp, se abre en otra pestaña");
+    a.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2s.2-1.1.1-1.2-.2-.2-.4-.3z"/></svg><span>WhatsApp</span>';
+    document.body.appendChild(a);
   }
 
   /* ---------- Formulario de contacto ---------- */
