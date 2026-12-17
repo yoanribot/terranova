@@ -5,11 +5,11 @@ import { Member } from "@/types/data";
 
 const OurTeam = ({ title, members }: { title: string; members: Member[] }) => {
   return (
-    <section className={sharedStyles.container}>
+    <section id="team" className={sharedStyles.container}>
       <SectionTitle title={title} />
 
-      <section id="team" className="flex gap-6 flex-wrap justify-center">
-        {members.map((member) => {
+      <div className="flex gap-6 flex-wrap justify-center">
+        {members?.map((member) => {
           const imagePath = member.image?.url
             ? member.image.url
             : "/team/default-team-member.jpg";
@@ -20,10 +20,11 @@ const OurTeam = ({ title, members }: { title: string; members: Member[] }) => {
               title={member.title}
               description={member.text}
               imagePath={imagePath}
+              tags={member.tags}
             />
           );
         })}
-      </section>
+      </div>
     </section>
   );
 };

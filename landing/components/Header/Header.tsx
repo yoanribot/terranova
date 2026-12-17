@@ -1,93 +1,61 @@
-"use client";
+﻿"use client";
 
-import Link from "next/link";
-import { useState, useEffect } from "react";
+import Link from "@/components/PageLink";
+import Image from "next/image";
+import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
+import { ArrowUpRight, Menu, X } from "lucide-react";
 import styles from "./Header.module.css";
-import sharedStyles from "@/app/shared.module.css";
-import clsx from "clsx";
 
 const navigationLinks = [
-  { id: "services", href: "#services", label: "Servicios" },
-  { id: "team", href: "#team", label: "Nuestro Equipo" },
-  { id: "map", href: "#map", label: "Nuestra Ubicación" },
-  { id: "contact", href: "#footer", label: "Contacto" },
+  { href: "/servicios", label: "Tratamientos" },
+  { href: "/pacientes", label: "Prepara tu visita" },
+  { href: "/#map", label: "Dónde estamos" },
 ];
 
-const Header = () => {
+function currentSection(pathname: string, href: string): "page" | "location" | undefined {
+  if (pathname === href) return "page";
+  if (href === "/servicios" && pathname.startsWith("/servicios/")) return "location";
+  return undefined;
+}
+
+export default function Header({ title }: { title?: string }) {
+  const companyName = title || "Terranova Clinica Dental";
   const [isOpen, setIsOpen] = useState(false);
-  const [isScrolled, setIsScrolled] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
+  const pathname = usePathname();
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-    };
-
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+    if (!isOpen) return;
+    function closeOnEscape(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setIsOpen(false);
+        menuButton.current?.focus();
+      }
+    }
+    document.addEventListener("keydown", closeOnEscape);
+    return () => document.removeEventListener("keydown", closeOnEscape);
+  }, [isOpen]);
 
   return (
     <header className={styles.header}>
-      <div className={sharedStyles.container}>
-        <div className="flex justify-between">
-          {/* Logo */}
-          <Link
-            href="/"
-            className={clsx(styles.logo, { [styles.logoScrolled]: isScrolled })}
-          >
-            <div className={styles.logoText}>Terranova</div>
-          </Link>
-
-          {/* Desktop Navigation */}
-          <nav className={styles.desktopNav}>
-            {navigationLinks.map((link) => (
-              <Link key={link.id} href={link.href} className={styles.navLink}>
-                {link.label}
-              </Link>
-            ))}
-          </nav>
-
-          {/* Mobile Menu Button */}
-          <button
-            onClick={() => setIsOpen(!isOpen)}
-            className={styles.menuButton}
-            aria-label="Toggle menu"
-          >
-            <span
-              className={`${styles.menuLine} ${
-                isOpen ? styles.menuLineActive1 : ""
-              }`}
-            />
-            <span
-              className={`${styles.menuLine} ${
-                isOpen ? styles.menuLineActive2 : ""
-              }`}
-            />
-            <span
-              className={`${styles.menuLine} ${
-                isOpen ? styles.menuLineActive3 : ""
-              }`}
-            />
-          </button>
-        </div>
-
-        {/* Mobile Navigation */}
-        <div
-          className={`${styles.mobileNavWrapper} ${
-            isOpen ? styles.mobileNavOpen : ""
-          }`}
-        >
-          <nav className={styles.mobileNav}>
-            {navigationLinks.map((link) => (
-              <Link key={link.id} href={link.href} className={styles.navLink}>
-                {link.label}
-              </Link>
-            ))}
-          </nav>
-        </div>
+      <div className={styles.inner}>
+        <Link href="/" className={styles.logo} aria-label={`${companyName}, inicio`}>
+          <Image src="/logo.svg" width={44} height={44} alt="" />
+          <span><strong>{companyName}</strong><span>San Blas-Canillejas · Madrid</span></span>
+        </Link>
+        <nav className={styles.desktopNav} aria-label="Navegación principal">
+          {navigationLinks.map(link => <Link key={link.href} href={link.href} className={styles.navLink} aria-current={currentSection(pathname, link.href)}>{link.label}</Link>)}
+        </nav>
+        <Link href="/#contact" className={styles.appointment}>Pide tu cita <ArrowUpRight size={17} aria-hidden="true" /></Link>
+        <button ref={menuButton} type="button" onClick={() => setIsOpen(open => !open)} className={styles.menuButton} aria-label={isOpen ? "Cerrar menú" : "Abrir menú"} aria-expanded={isOpen} aria-controls="mobile-navigation">
+          {isOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
+        </button>
       </div>
+      <nav id="mobile-navigation" className={styles.mobileNav} hidden={!isOpen} aria-label="Navegación móvil">
+        {navigationLinks.map(link => <Link key={link.href} href={link.href} className={styles.navLink} onClick={() => setIsOpen(false)} aria-current={currentSection(pathname, link.href)}>{link.label}<ArrowUpRight size={18} aria-hidden="true" /></Link>)}
+        <Link href="/#contact" className={styles.navLink} onClick={() => setIsOpen(false)}>Contacto <ArrowUpRight size={18} aria-hidden="true" /></Link>
+      </nav>
     </header>
   );
-};
-
-export default Header;
+}

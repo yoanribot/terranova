@@ -1,0 +1,3115 @@
+{
+  "exportedAt": "2026-08-28T22:46:26.707Z",
+  "home": {
+    "title": "Terranova Clinica Dental",
+    "description": "Terranova Clínica Dental en San Blas-Canillejas, Madrid. Información sobre tratamientos, preguntas para tu consulta y preparación de visitas en Calle Alcalá, 573.",
+    "sections": [
+      {
+        "__component": "layout.hero-section",
+        "heading": "Bienvenidos a Terranova Clínica Dental",
+        "subHeading": "\"Una nueva forma de cuidar tu sonrisa.”",
+        "text": null,
+        "link": {
+          "id": 11,
+          "href": "https://wa.me/+34659376232",
+          "label": "Reserva una cita",
+          "is_external": 1
+        },
+        "image": {
+          "url": "/content/media/terranova-clinica-dental-oficina.webp",
+          "alternativeText": "Recepción y sala de espera de Terranova Clinica Dental",
+          "sourceUrl": "/content/media/terranova-clinica-dental-oficina.webp"
+        }
+      },
+      {
+        "__component": "layout.about-us",
+        "title": "Acerca de Nosotros",
+        "text": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "En Terranova, nuestro equipo de dentistas está especializado en el cuidado integral de la salud bucodental, ofreciendo tratamientos personalizados con los más altos estándares de calidad.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Ubicada en San Blas-Canillejas, Madrid, nuestra clínica le recibe en un entorno acogedor, moderno y altamente profesional, diseñado para garantizar una experiencia cómoda y segura en cada visita.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Ofrecemos una atención odontológica integral a toda la familia que abarca todas las especialidades. Desde periodoncia y ortodoncia hasta implantología y estética dental, garantizamos un cuidado completo y adaptado a cada necesidad.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Atendemos a pacientes que buscan una clínica dental en Madrid de confianza, combinando experiencia clínica, trato cercano y planes de tratamiento adaptados a cada necesidad para lograr resultados duraderos.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "image": {
+          "url": "/content/media/about_us_724b4a9ce5.webp",
+          "alternativeText": "about_us.jpg",
+          "sourceUrl": "/uploads/about_us_724b4a9ce5.jpg"
+        }
+      },
+      {
+        "__component": "layout.services",
+        "title": "Tratamientos y Servicios",
+        "services": [
+          {
+            "id": 25,
+            "slug": "implantologia-dental",
+            "title": "Cirugía Oral e Implantología",
+            "text": "Recupera tu sonrisa y funcionalidad con nuestros implantes dentales de alta calidad.",
+            "image": {
+              "url": "/content/media/Foto_Implantes_01e6128ee1.webp",
+              "alternativeText": "Foto Implantes.jpg",
+              "sourceUrl": "/uploads/Foto_Implantes_01e6128ee1.jpg"
+            }
+          },
+          {
+            "id": 26,
+            "slug": "endodoncia",
+            "title": "Endodoncia",
+            "text": "Salva tu diente natural y elimina el dolor con nuestro tratamiento de endodoncia.",
+            "image": {
+              "url": "/content/media/Foto_Endo_f6039421d2.webp",
+              "alternativeText": "Foto Endo.png",
+              "sourceUrl": "/uploads/Foto_Endo_f6039421d2.png"
+            }
+          },
+          {
+            "id": 27,
+            "slug": "periodoncia",
+            "title": "Periodoncia",
+            "text": "Protege la salud de tus encías con nuestros tratamientos especializados en periodoncia.",
+            "image": {
+              "url": "/content/media/Foto_Periodoncia_e8143ab427.webp",
+              "alternativeText": "Foto Periodoncia.png",
+              "sourceUrl": "/uploads/Foto_Periodoncia_e8143ab427.png"
+            }
+          },
+          {
+            "id": 28,
+            "slug": "carillas-dentales",
+            "title": "Carillas Dentales",
+            "text": "Consulta las opciones de carillas y qué valorar antes de modificar la superficie de tus dientes.",
+            "image": {
+              "url": "/content/media/Diseno_sin_titulo_9_a4e8892bba.webp",
+              "alternativeText": "Diseño sin título (9).png",
+              "sourceUrl": "/uploads/Diseno_sin_titulo_9_a4e8892bba.png"
+            }
+          },
+          {
+            "id": 29,
+            "slug": "blanqueamiento",
+            "title": "Blanqueamientos",
+            "text": "Deslumbra con una sonrisa más blanca y brillante gracias a nuestro blanqueamiento dental.",
+            "image": {
+              "url": "/content/media/woman_whitening_teeth_dentistry_with_special_equipment_dd403b867b.webp",
+              "alternativeText": "woman-whitening-teeth-dentistry-with-special-equipment.jpg",
+              "sourceUrl": "/uploads/woman_whitening_teeth_dentistry_with_special_equipment_dd403b867b.jpg"
+            }
+          },
+          {
+            "id": 30,
+            "slug": "estetica-facial",
+            "title": "Estética Facial",
+            "text": "Información sobre tratamientos de estética facial, valoración profesional y riesgos que debes conocer.",
+            "image": {
+              "url": "/content/media/close_up_woman_getting_lip_filler_clinic_aac5bdd067.webp",
+              "alternativeText": "close-up-woman-getting-lip-filler-clinic.jpg",
+              "sourceUrl": "/uploads/close_up_woman_getting_lip_filler_clinic_aac5bdd067.jpg"
+            }
+          },
+          {
+            "id": 36,
+            "slug": "ortodoncia-invisible",
+            "title": "Ortodoncia Invisible",
+            "text": "Alinea tus dientes de manera discreta con nuestra ortodoncia invisible.",
+            "image": {
+              "url": "/content/media/Foto_Ort_Invisible_051f80e315.webp",
+              "alternativeText": "Foto Ort Invisible.png",
+              "sourceUrl": "/uploads/Foto_Ort_Invisible_051f80e315.png"
+            }
+          },
+          {
+            "id": 31,
+            "slug": "ortodoncia-fija",
+            "title": "Ortodoncia Fija",
+            "text": "Corrige tus dientes y mejora tu mordida con nuestras soluciones de ortodoncia.",
+            "image": {
+              "url": "/content/media/Foto_Ort_Fija_b20a13a924.webp",
+              "alternativeText": "Foto Ort Fija.png",
+              "sourceUrl": "/uploads/Foto_Ort_Fija_b20a13a924.png"
+            }
+          },
+          {
+            "id": 32,
+            "slug": "odontopediatria",
+            "title": "Odontopediatría",
+            "text": "Cuidamos de la salud dental de los más pequeños de la casa para prevenir problemas futuros.",
+            "image": {
+              "url": "/content/media/dental_plate_expansion_jaw_child_plate_heaven_there_is_enough_room_molars_happy_girl_holding_orthodontic_plate_her_hands_e3735c4033.webp",
+              "alternativeText": "dental-plate-expansion-jaw-child-plate-heaven-there-is-enough-room-molars-happy-girl-holding-orthodontic-plate-her-hands.jpg",
+              "sourceUrl": "/uploads/dental_plate_expansion_jaw_child_plate_heaven_there_is_enough_room_molars_happy_girl_holding_orthodontic_plate_her_hands_e3735c4033.jpg"
+            }
+          },
+          {
+            "id": 33,
+            "slug": "protesis",
+            "title": "Prótesis dentales",
+            "text": "Conoce las opciones de prótesis dentales y qué preguntar sobre adaptación y mantenimiento.",
+            "image": {
+              "url": "/content/media/Foto_protesis_4bbc7c1957.webp",
+              "alternativeText": "Foto protesis.jpg",
+              "sourceUrl": "/uploads/Foto_protesis_4bbc7c1957.jpg"
+            }
+          },
+          {
+            "id": 34,
+            "slug": "bruxismo",
+            "title": "Bruxismo",
+            "text": "Ofrecemos un abordaje especializado para el diagnóstico y tratamiento de los trastornos de la Articulación Temporomandibular (ATM) y el bruxismo.",
+            "image": {
+              "url": "/content/media/Foto_Bruxismo_4f47cad15c.webp",
+              "alternativeText": "Foto Bruxismo.png",
+              "sourceUrl": "/uploads/Foto_Bruxismo_4f47cad15c.png"
+            }
+          },
+          {
+            "id": 37,
+            "slug": "cbct-dental",
+            "title": "CBCT y escáner intraoral",
+            "text": "Conoce cómo se complementan la imagen dental 3D y el escaneado óptico, para qué se utilizan y cuándo están indicados.",
+            "image": {
+              "url": "/content/media/cbct-dental-radiografia.webp",
+              "alternativeText": "Paciente colocado en un equipo de radiografía dental",
+              "sourceUrl": "https://dentalworld.com.ph/wp-content/uploads/2025/08/dental-xray-compressed.jpg.webp"
+            }
+          },
+          {
+            "id": 35,
+            "slug": "aseguradora",
+            "title": "Aseguradoras dentales",
+            "text": "Consulta las compañías y redes con las que trabajamos y cómo preparar tu visita con seguro.",
+            "image": {
+              "url": "/content/media/terranova-aseguradoras.jpeg",
+              "alternativeText": "Información de las compañías y redes dentales con las que trabaja Terranova Clinica Dental",
+              "sourceUrl": "/content/media/terranova-aseguradoras.jpeg"
+            }
+          },
+          {
+            "id": 38,
+            "slug": "financiaciones",
+            "title": "Financiaciones",
+            "text": "Consulta las opciones de financiación de tu tratamiento: hasta 12 meses sin intereses, según las condiciones disponibles y la aprobación de la entidad financiera.",
+            "image": {
+              "url": "/content/media/terranova-clinica-dental-oficina.webp",
+              "alternativeText": "Recepción de Terranova Clinica Dental",
+              "sourceUrl": "/content/media/terranova-clinica-dental-oficina.webp"
+            }
+          }
+        ]
+      },
+      {
+        "__component": "layout.location",
+        "title": "Dónde y como encontrarnos",
+        "description": "Cerca del Metro Torre Arias (L5)",
+        "phoneMain": "+34 913 20 12 21",
+        "phoneSecondary": "+34 659 37 62 32",
+        "email": "terranovadental573@gmail.com",
+        "address": "C. Alcalá, 573 Local, San Blas-Canillejas, 28022 Madrid",
+        "location": {
+          "id": 3,
+          "latitude": "40.44483",
+          "longitude": "-3.61544"
+        },
+        "schedules": [
+          {
+            "day": "Lunes",
+            "availability": "10:00 - 14:00 / 16:00 - 20:00"
+          },
+          {
+            "day": "Martes",
+            "availability": "10:00 - 14:00 / 16:00 - 20:00"
+          },
+          {
+            "day": "Miércoles",
+            "availability": "10:00 - 14:00 / 16:00 - 20:00"
+          },
+          {
+            "day": "Jueves",
+            "availability": "10:00 - 14:00 / 16:00 - 20:00"
+          },
+          {
+            "day": "Viernes",
+            "availability": "10:00 - 14:00 / 16:00 - 20:00"
+          },
+          {
+            "day": "Sábado",
+            "availability": "10:00 - 14:00"
+          },
+          {
+            "day": "Domingo",
+            "availability": "Cerrado"
+          }
+        ]
+      },
+      {
+        "__component": "layout.socials",
+        "socials": [
+          {
+            "href": "https://wa.me/+34659376232",
+            "label": "whatsapp",
+            "isExternal": 1
+          },
+          {
+            "href": "https://www.instagram.com/terranova_clinica_dental",
+            "label": "instagram",
+            "isExternal": 1
+          },
+          {
+            "href": "https://www.facebook.com/profile.php?id=61588181554038",
+            "label": "Facebook",
+            "isExternal": 1
+          },
+          {
+            "href": "https://www.doctoralia.es/clinicas/terranova-clinica-dental",
+            "label": "Doctoralia",
+            "isExternal": 1
+          }
+        ]
+      }
+    ]
+  },
+  "blogs": [
+    {
+      "slug": "cbct-dental",
+      "title": "CBCT dental 3D y escáner intraoral",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Dos herramientas digitales, información diferente"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "En Terranova Clinica Dental combinamos imagen tridimensional y escaneado intraoral para estudiar cada caso y explicar las opciones de tratamiento con claridad. Son herramientas complementarias: cada una registra una parte distinta de la boca."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "CBCT o TAC dental 3D: estudiar la anatomía"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El CBCT es una tomografía computarizada de haz cónico. Utiliza rayos X para reconstruir imágenes en tres dimensiones de los dientes, los maxilares y otras estructuras de la región maxilofacial. A diferencia de una radiografía plana, permite estudiar la zona desde distintos ángulos."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implantes: valorar las dimensiones del hueso y su relación con estructuras anatómicas próximas."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Cirugía oral: estudiar dientes retenidos y la anatomía de la zona antes de una intervención."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Endodoncia y otros casos complejos: obtener información adicional cuando las imágenes habituales no resuelven la duda clínica."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Una exploración indicada para tu caso"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El CBCT no se realiza de forma rutinaria a todas las personas. El profesional debe valorar la exploración clínica y las imágenes previas, justificar la prueba y elegir el campo de visión adecuado. Utiliza radiación ionizante y puede suponer una exposición mayor que una radiografía dental convencional; la dosis depende del estudio y del equipo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Antes de la prueba, comunica si estás embarazada o crees que podrías estarlo y aporta las imágenes anteriores para evitar repeticiones innecesarias. En niños y adolescentes se requiere especial atención a la justificación y al ajuste de la exploración."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Escáner intraoral: una impresión digital de tu boca"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El escáner intraoral obtiene un modelo de la superficie de los dientes y las encías mediante un registro óptico, sin rayos X. Puede sustituir las pastas de impresión cuando el tipo de trabajo y la situación clínica lo permiten."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Estos registros ayudan a planificar coronas, prótesis, rehabilitaciones y determinados tratamientos de ortodoncia. También permiten mostrarte la forma de tus dientes y la mordida de manera visual. No sustituyen al CBCT cuando se necesita estudiar el hueso o las estructuras internas."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "De los registros a tu próxima cita"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Cuando está indicado, combinar ambas técnicas permite relacionar la información de las superficies dentales con la anatomía ósea. El resultado debe interpretarse junto con la exploración clínica: disponer de más imágenes no garantiza por sí solo un diagnóstico ni un resultado concreto."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Después del escaneado, el profesional interpreta los registros y valora si hay hallazgos que requieren atención. Te explica qué significan, qué opciones existen y qué pasos recomienda. Si necesitas tratamiento, se organiza una cita posterior según el plan acordado; realizar una prueba no implica tratarte ese mismo día."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/cbct-dental-radiografia.webp",
+        "alternativeText": "Paciente colocado en un equipo de radiografía dental",
+        "sourceUrl": "https://dentalworld.com.ph/wp-content/uploads/2025/08/dental-xray-compressed.jpg.webp"
+      },
+      "images": []
+    },
+    {
+      "slug": "implantologia-dental",
+      "title": "Implantes dentales",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué sustituye un implante"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Un implante dental es una estructura que se coloca mediante cirugía para sustituir la raíz de un diente perdido. Puede servir de apoyo a una corona, un puente o determinadas prótesis."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "No es la única forma de reponer dientes. Un puente o una prótesis removible pueden ser alternativas, según el estado de la boca y tus preferencias."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué se valora antes de empezar"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "El estado de las encías y de los dientes próximos."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "La cantidad de hueso y las pruebas que puedan estar indicadas."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Los antecedentes médicos, la medicación y el consumo de tabaco."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "La posibilidad de limpiar y mantener la futura prótesis."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Cirugía oral y tratamientos previos"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "En algunas bocas es necesario tratar primero las encías o valorar una intervención para preparar el hueso. No todas las personas necesitan los mismos pasos."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Pide que te expliquen la finalidad de cada procedimiento, sus riesgos, las alternativas y cómo puede cambiar el calendario del tratamiento."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Vivir con un implante"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Los implantes también necesitan cuidados. Solicita una demostración de limpieza y conserva los datos de la marca y el modelo que se han colocado."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Si notas movilidad, dolor o un cambio en la forma de morder, contacta con tu profesional para que lo valore. Evita ajustar o manipular las piezas por tu cuenta."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/Foto_Banner_Blog_20d3d4ea8f.webp",
+        "alternativeText": "Foto Banner Blog.png",
+        "sourceUrl": "/uploads/Foto_Banner_Blog_20d3d4ea8f.png"
+      },
+      "images": []
+    },
+    {
+      "slug": "periodoncia",
+      "title": "Cuidado de las encías",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Gingivitis y periodontitis: qué cambia"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "La gingivitis es una inflamación de las encías. La periodontitis afecta también a los tejidos y al hueso que sostienen los dientes."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "No se distinguen solo mirando una fotografía. La exploración puede incluir mediciones alrededor de cada diente y radiografías si son necesarias."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Señales que conviene comentar"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Encías que sangran al cepillarse o de forma espontánea."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Inflamación, molestias o retracción de la encía."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Mal aliento persistente."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Dientes que se mueven o cambios al morder."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Un tratamiento adaptado al diagnóstico"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El objetivo es controlar la infección y conservar el soporte dental. Puede incluir limpieza profesional por debajo de la encía y, en algunos casos, otras intervenciones."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El tabaco, la diabetes y otros antecedentes pueden influir en la evolución. Coméntalos aunque no parezcan relacionados con tus encías."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Aprender una rutina que puedas mantener"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Pide que te enseñen cómo limpiar entre los dientes y qué herramientas se adaptan a tu boca. Una demostración práctica suele ser más útil que una lista de productos."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "La frecuencia del mantenimiento se acuerda según el riesgo y la respuesta al tratamiento. No existe una única pauta válida para todas las personas."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/Foto_Banner_Blog_20d3d4ea8f.webp",
+        "alternativeText": "Foto Banner Blog.png",
+        "sourceUrl": "/uploads/Foto_Banner_Blog_20d3d4ea8f.png"
+      },
+      "images": []
+    },
+    {
+      "slug": "carillas-dentales",
+      "title": "Carillas dentales",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué pueden cambiar las carillas"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Las carillas son capas de material que cubren la cara visible del diente. Se pueden valorar para determinados cambios de forma, color o tamaño."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "No sustituyen el tratamiento de caries o problemas de encías. La salud de la boca debe revisarse antes de iniciar un cambio estético."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Composite y cerámica"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El composite es una resina que puede modelarse sobre el diente. Las carillas de cerámica se elaboran a medida y se adhieren a la superficie preparada."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Cada opción tiene necesidades distintas de conservación, reparación y sustitución. Pregunta qué diferencias importan en tus dientes, además del aspecto inicial."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué debes conocer antes de aceptar"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Qué dientes se tratarían y por qué."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Si hace falta retirar esmalte y si el cambio sería irreversible."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Cómo influyen tu mordida y los hábitos de apretamiento."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Qué revisiones, reparaciones y futuras sustituciones se contemplan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Otras maneras de abordar un cambio estético"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Si te preocupa el color, puede ser útil estudiar el blanqueamiento. Si el objetivo es la posición de los dientes, puede valorarse la ortodoncia."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Son tratamientos distintos, con indicaciones y limitaciones propias. Una comparación clara te ayudará a elegir sin asumir que las carillas son siempre el primer paso."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/Foto_Banner_Blog_20d3d4ea8f.webp",
+        "alternativeText": "Foto Banner Blog.png",
+        "sourceUrl": "/uploads/Foto_Banner_Blog_20d3d4ea8f.png"
+      },
+      "images": []
+    },
+    {
+      "slug": "aseguradora",
+      "title": "Aseguradoras dentales",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Tu seguro, con una explicación clara"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "En Terranova Clinica Dental trabajamos con ASISA, DKV, Allianz, Santalucía, Línea Directa, Divina Seguros, HNA, MGS Seguros, AFEMEFA, Atlántida y AvantSalud. Si tienes un seguro dental, consúltanos: te ayudamos a identificar qué información necesitas para aprovechar las prestaciones de tu póliza."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "No necesitas conocer todos los detalles de tu contrato para pedir orientación. Empieza por el nombre de tu compañía y el producto que tienes contratado. La confirmación de cobertura, autorizaciones e importes se realiza según las condiciones de tu seguro y la actuación prevista."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué conviene tener a mano"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "El nombre de la compañía y del seguro o producto contratado."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "La tarjeta de asegurado y la documentación que te indiquen para presentar en la cita."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Las autorizaciones que ya tengas y las dudas que quieras resolver sobre tu cobertura."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "No envíes fotografías de tu tarjeta, el número completo de tu póliza, DNI ni documentación médica a través del formulario general. Te indicaremos cómo aportar la información necesaria por el canal adecuado."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué puede significar que una prestación esté cubierta"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Según el producto, puede haber actuaciones incluidas, precios concertados o importes a tu cargo. Una franquicia es una cantidad que paga el asegurado conforme a su póliza. El mismo nombre de compañía puede corresponder a productos con condiciones distintas."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Antes de aceptar el tratamiento, pide un presupuesto que distinga las prestaciones incluidas, las cantidades que debes abonar y las actuaciones privadas. Consulta también si necesitas autorización, si existe algún límite o si las pruebas y revisiones tienen condiciones específicas."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Primero tu valoración; después, las opciones"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El profesional valora tu salud bucodental y te explica qué actuaciones están indicadas. La cobertura del seguro y las condiciones económicas se revisan por separado: que una actuación esté incluida no significa que la necesites, ni que una exclusión cambie la valoración clínica."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Si tu propuesta necesita autorización, te orientamos sobre qué debes confirmar con la entidad y qué información conviene preparar. La aprobación y los plazos dependen de la aseguradora; consultar o pedir cita no sustituye esa confirmación."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Si tu seguro no aparece o necesitas otras opciones"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Pregúntanos antes de descartar tu visita. Podemos orientarte sobre cómo comprobar tu compañía o consultar un presupuesto para las actuaciones que no estén incluidas. También puedes conocer las opciones de financiación disponibles, sujetas a las condiciones y aprobación de la entidad financiera."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/terranova-aseguradoras.jpeg",
+        "alternativeText": "Información de las compañías y redes dentales con las que trabaja Terranova Clinica Dental",
+        "sourceUrl": "/content/media/terranova-aseguradoras.jpeg"
+      },
+      "images": []
+    },
+    {
+      "slug": "financiaciones",
+      "title": "Financiaciones",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Cuidar de tu sonrisa, con opciones de pago"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "En Terranova Clínica Dental queremos que cuidar de tu sonrisa sea más fácil. Por eso, ponemos a tu disposición diferentes opciones de financiación a través de entidades colaboradoras como Pepper Finance, Findirect y Frakmenta."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Hasta 12 meses sin intereses, según condiciones"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Puedes financiar tus tratamientos dentales hasta en 12 meses sin intereses, según las condiciones de la financiación disponible y la aprobación de la entidad financiera."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Así podrás organizar el pago de tu tratamiento en cómodas cuotas y acceder a la atención odontológica que necesitas con mayor tranquilidad."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Entidades y soluciones colaboradoras"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Pepper Finance y Findirect ofrecen soluciones para organizar el pago de compras y servicios. Frakmenta es una solución de pago fraccionado de Findirect. Consulta con el equipo qué alternativa está disponible para tu presupuesto y pide las condiciones de esa propuesta concreta."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Tu sonrisa, a tu ritmo"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consulta con nuestro equipo las opciones de financiación disponibles y encuentra la alternativa que mejor se adapte a ti."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Una propuesta que puedas entender"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Antes de decidir, solicita el presupuesto del tratamiento y las condiciones concretas de financiación. Revisa el importe de las cuotas, el calendario de pagos, la TAE, el coste total y las posibles comisiones de la operación."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "La financiación está sujeta a la aprobación de la entidad financiera y a las condiciones aplicables a cada operación."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/terranova-clinica-dental-oficina.webp",
+        "alternativeText": "Recepción de Terranova Clinica Dental",
+        "sourceUrl": "/content/media/terranova-clinica-dental-oficina.webp"
+      },
+      "images": []
+    },
+    {
+      "slug": "odontopediatria",
+      "title": "Odontología infantil",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Cuidar desde los primeros dientes"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "La odontología infantil se ocupa de la salud bucodental durante el crecimiento. Incluye prevención, valoración de caries y seguimiento del desarrollo de los dientes."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Una visita no tiene que empezar con un tratamiento. También puede servir para observar, preguntar y practicar cuidados con la familia."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué puede revisar el profesional"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "La aparición de los dientes y el estado de las encías."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Las zonas que cuesta limpiar y el riesgo de caries."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "La mordida y los hábitos que conviene comentar."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Los antecedentes de golpes, molestias o tratamientos previos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Una rutina sencilla para casa"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Pide que te enseñen cómo ayudar en el cepillado y qué cantidad y tipo de dentífrico corresponde a la edad. El acompañamiento adulto permite comprobar que la limpieza llega a todas las zonas."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Las medidas preventivas, como el flúor profesional o los selladores, se deciden según la valoración. No todos los niños necesitan lo mismo."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Hacer la consulta más fácil"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Lleva tus preguntas y comenta si hay necesidades de comunicación, sensibilidad o experiencias previas que deban tenerse en cuenta."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Habla de la visita con calma. El objetivo es que el menor y su acompañante comprendan qué se va a hacer y puedan expresar sus dudas."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/Foto_Banner_Blog_20d3d4ea8f.webp",
+        "alternativeText": "Foto Banner Blog.png",
+        "sourceUrl": "/uploads/Foto_Banner_Blog_20d3d4ea8f.png"
+      },
+      "images": []
+    },
+    {
+      "slug": "bruxismo",
+      "title": "Bruxismo y dolor mandibular",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Bruxismo, articulación y dolor: tres ideas distintas"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El bruxismo consiste en apretar o rechinar los dientes. Puede ocurrir al dormir o durante la vigilia. El desgaste dental es un hallazgo que necesita valorar su origen."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "La articulación temporomandibular, o ATM, conecta la mandíbula con el cráneo. Los problemas de esa zona pueden afectar a la articulación, a los músculos o a ambos."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Información útil para la valoración"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Dónde notas la molestia y desde cuándo."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Si hay bloqueo o dificultad para abrir y masticar."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Si aprietas los dientes durante el día o alguien oye rechinamiento al dormir."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Qué tratamientos, férulas o cambios de mordida se han realizado antes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué puede aportar una férula"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Una férula se coloca sobre los dientes y puede ayudar a protegerlos. Su indicación, diseño y revisión deben adaptarse al objetivo acordado."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "La evidencia sobre su efecto en el dolor de los trastornos temporomandibulares es limitada. Si empeoras con ella, solicita una revisión en lugar de seguir usándola sin consultar."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Elegir opciones con prudencia"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Para los trastornos temporomandibulares se recomienda empezar por opciones conservadoras. Pide una explicación de los beneficios, los límites y las alternativas de cada propuesta."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "No hay evidencia suficiente de que tallar dientes o cambiar la mordida trate estos trastornos; algunos procedimientos pueden empeorarlos. Puedes solicitar una segunda opinión antes de una intervención irreversible."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/Foto_Banner_Blog_20d3d4ea8f.webp",
+        "alternativeText": "Foto Banner Blog.png",
+        "sourceUrl": "/uploads/Foto_Banner_Blog_20d3d4ea8f.png"
+      },
+      "images": []
+    },
+    {
+      "slug": "estetica-facial",
+      "title": "Estética facial",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué se valora antes de un relleno"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Los rellenos inyectables pueden utilizarse para modificar determinados volúmenes o contornos. La valoración debe partir de la anatomía, de la salud y de unas expectativas realistas."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "En el caso de los labios, comenta si te preocupa el volumen, el contorno o una asimetría. No todos los cambios se resuelven con el mismo producto ni con la misma cantidad."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Información que conviene llevar"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Antecedentes médicos, alergias y medicación habitual."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Rellenos u otros tratamientos faciales anteriores."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Molestias, lesiones o infecciones en la zona."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Dudas sobre el resultado, los cuidados o el seguimiento."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Entender los riesgos y los límites"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Los efectos adversos pueden incluir hinchazón, hematomas, dolor o infección. Una complicación vascular puede dañar tejidos y afectar a la visión."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Pide que te expliquen qué signos requieren atención y cómo contactar si aparecen. El consentimiento informado debe ayudarte a comprender, no limitarse a una firma."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Tomar una decisión con tiempo"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Confirma quién realiza el procedimiento y cómo puedes comprobar su cualificación. Pregunta por el producto concreto y por su indicación en España."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Las fuentes extranjeras ayudan a conocer riesgos generales, pero no acreditan la autorización local de un producto o profesional. Puedes pedir una segunda valoración o elegir no tratarte."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/Foto_Banner_Blog_20d3d4ea8f.webp",
+        "alternativeText": "Foto Banner Blog.png",
+        "sourceUrl": "/uploads/Foto_Banner_Blog_20d3d4ea8f.png"
+      },
+      "images": []
+    },
+    {
+      "slug": "endodoncia",
+      "title": "Endodoncia",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué es la pulpa y por qué se trata"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "La pulpa es el tejido blando que hay dentro del diente. Una caries profunda, una fractura u otros problemas pueden afectarla."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "La endodoncia permite retirar el tejido afectado, limpiar el interior y sellar los conductos. Antes de indicarla, hay que comprobar si el diente puede restaurarse."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué contar en la consulta"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Dónde notas dolor y desde cuándo."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Si la molestia aparece al masticar, con frío o con calor."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Si has observado inflamación, una fractura o un cambio de color."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Si ese diente ya recibió un tratamiento o sufrió un golpe."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Conservar el diente también exige reconstruirlo"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Una vez tratados los conductos, la parte exterior necesita quedar protegida y bien sellada. Según la cantidad de diente que quede, puede plantearse un empaste, una reconstrucción u otra restauración."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Si no es posible conservarlo, solicita que te expliquen las alternativas y el motivo del pronóstico."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Después de la cita"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Respeta las indicaciones sobre masticación, cuidado de la restauración provisional y revisiones. No pospongas la reparación definitiva sin consultarlo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Contacta con la clínica si la evolución es peor de lo esperado o se rompe la restauración provisional. Lleva a las revisiones las dudas sobre limpieza y función."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/Foto_Banner_Blog_20d3d4ea8f.webp",
+        "alternativeText": "Foto Banner Blog.png",
+        "sourceUrl": "/uploads/Foto_Banner_Blog_20d3d4ea8f.png"
+      },
+      "images": []
+    },
+    {
+      "slug": "protesis",
+      "title": "Prótesis dentales",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué significa fija y qué significa removible"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Una prótesis fija queda sujeta a dientes o implantes y no se retira para la limpieza habitual. Una removible se puede quitar y colocar."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Las prótesis parciales reponen algunos dientes; las completas sustituyen todos los de una arcada. Un implante puede ser un apoyo para ciertas prótesis, pero no es la prótesis en sí."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué opciones conviene comparar"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Cómo se sujeta cada alternativa y qué estructuras necesita."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Si hay actuaciones previas sobre dientes, encías o hueso."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Cómo se limpia y qué destreza requiere su uso."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Qué ajustes, revisiones y reparaciones puede necesitar."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Pruebas y adaptación"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "La fabricación puede requerir registros y varias pruebas. Antes de dar por terminado el proceso, pregunta por el ajuste, el habla y la forma de morder."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Cuando hay extracciones recientes, la boca cambia al cicatrizar. Una solución provisional puede necesitar ajustes o una sustitución posterior."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Limpieza y revisiones"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Pide instrucciones para tu tipo de prótesis. No todos los materiales admiten los mismos productos ni necesitan los mismos cuidados."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Una prótesis floja, rota o dolorosa requiere valoración. Lleva las piezas al profesional si se rompe y evita las reparaciones domésticas."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/Foto_Banner_Blog_20d3d4ea8f.webp",
+        "alternativeText": "Foto Banner Blog.png",
+        "sourceUrl": "/uploads/Foto_Banner_Blog_20d3d4ea8f.png"
+      },
+      "images": []
+    },
+    {
+      "slug": "ortodoncia-invisible",
+      "title": "Ortodoncia con alineadores",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué son los alineadores"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Son férulas transparentes fabricadas a medida. Cada una aplica cambios progresivos en la posición de ciertos dientes."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Al ser removibles, facilitan el acceso para la limpieza. Esa característica también exige constancia: deben colocarse durante el tiempo indicado y cambiarse según la pauta acordada."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué necesitas tener claro antes de empezar"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Qué problema se quiere corregir y qué límites tiene el plan."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Si harán falta elementos adicionales o actuaciones sobre los dientes."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Qué revisiones presenciales se han previsto."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Qué incluye el presupuesto si se modifica la secuencia."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "La simulación orienta; la revisión comprueba"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Una representación digital sirve para hablar de los objetivos. La respuesta real de los dientes puede requerir ajustes."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "No cambies de alineador ni aceleres la secuencia por tu cuenta. Si un aparato deja de encajar o aparecen molestias nuevas, contacta con el equipo que lleva el tratamiento."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Los cuidados continúan después"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El final de los movimientos no significa que ya no sean necesarios cuidados. Los retenedores ayudan a conservar la posición lograda."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Solicita una demostración de limpieza y acuerda qué hacer si pierdes o rompes un alineador o un retenedor."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/Foto_Banner_Blog_20d3d4ea8f.webp",
+        "alternativeText": "Foto Banner Blog.png",
+        "sourceUrl": "/uploads/Foto_Banner_Blog_20d3d4ea8f.png"
+      },
+      "images": []
+    },
+    {
+      "slug": "blanqueamiento",
+      "title": "Blanqueamiento dental",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Qué puede aclararse y qué no"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El blanqueamiento utiliza productos específicos para aclarar el color de los dientes naturales. No cambia su posición, su forma ni reemplaza los tratamientos que necesita una boca enferma."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Las manchas tienen causas distintas. Antes de empezar, pregunta qué puede responder al tratamiento y qué opciones existen para las que no responderían."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Por qué es importante una revisión previa"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Permite valorar la salud de los dientes y las encías."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ayuda a identificar restauraciones visibles y diferencias de color."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Sirve para comentar antecedentes de sensibilidad."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Permite ajustar el método a la situación de tu boca."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Durante el tratamiento"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Sigue la pauta indicada y solicita una explicación práctica si debes utilizar férulas en casa. Los productos y los tiempos no son intercambiables."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Pueden aparecer sensibilidad o irritación. Una supervisión profesional permite valorar esas molestias y decidir si hay que modificar el plan."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Pensar en el resultado y en su cuidado"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El objetivo debe ser un cambio compatible con tu dentición, no alcanzar una imagen de referencia a cualquier coste."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Antes de contratar retoques, revisa si están indicados y qué incluye su precio. Mantén la limpieza y las revisiones que te hayan recomendado."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/Foto_Banner_Blog_20d3d4ea8f.webp",
+        "alternativeText": "Foto Banner Blog.png",
+        "sourceUrl": "/uploads/Foto_Banner_Blog_20d3d4ea8f.png"
+      },
+      "images": []
+    },
+    {
+      "slug": "aviso-legal",
+      "title": "Aviso Legal",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "LEY DE LOS SERVICIOS DE LA SOCIEDAD DE LA INFORMACIÓN (LSSI)",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Toda persona que acceda a este sitio web asume el papel de usuario, comprometiéndose a la observancia y cumplimiento riguroso de las disposiciones aquí dispuestas, así como a cualquier otra disposición legal que fuera de aplicación.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "DATOS IDENTIFICATIVOS",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Nombre de dominio: www.terranovaclinicadental.es",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Nombre comercial: Terranova Clinica Dental",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Dirección de la clínica: Calle Alcalá, 573, 28022 Madrid"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Teléfono: 913 20 12 21",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "e-mail: terranovadental573@gmail.com",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "DERECHOS DE PROPIEDAD INTELECTUAL E INDUSTRIAL",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Independientemente de la finalidad para la que fueran destinados, la reproducción total o parcial, uso, explotación, distribución y comercialización, requiere en todo caso la autorización escrita previa por parte del RESPONSABLE. Cualquier uso no autorizado previamente se considera un incumplimiento grave de los derechos de propiedad intelectual o industrial del autor.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Los diseños, logotipos, texto y/o gráficos ajenos al RESPONSABLE y que pudieran aparecer en el sitio web, pertenecen a sus respectivos propietarios, siendo ellos mismos responsables de cualquier posible controversia que pudiera suscitarse respecto a los mismos. El RESPONSABLE autoriza expresamente a que terceros puedan redirigir directamente a los contenidos concretos del sitio web, y en todo caso redirigir al sitio web principal de www.terranovaclinicadental.es.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "El RESPONSABLE reconoce a favor de sus titulares los correspondientes derechos de propiedad intelectual e industrial, no implicando su sola mención o aparición en el sitio web la existencia de derechos o responsabilidad alguna sobre los mismos, como tampoco respaldo, patrocinio o recomendación por parte del mismo.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Para realizar cualquier tipo de observación respecto a posibles incumplimientos de los derechos de propiedad intelectual o industrial, así como sobre cualquiera de los contenidos del sitio web, puede hacerlo a través del correo electrónico terranovadental573@gmail.com.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "EXENCIÓN DE RESPONSABILIDADES",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "El RESPONSABLE se exime de cualquier tipo de responsabilidad derivada de la información publicada en su sitio web siempre que no tenga conocimiento efectivo de que esta información haya sido manipulada o introducida por un tercero ajeno al mismo o, si lo tiene, haya actuado con diligencia para retirar los datos o hacer imposible el acceso a ellos.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Uso de Cookies",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Este sitio web utiliza almacenamiento local para recordar tus preferencias de privacidad durante 180 días. Los servicios opcionales de análisis, mapas y publicidad solo se cargan con los permisos correspondientes. Puedes consultar las finalidades, proveedores y opciones de gestión en la política de cookies.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Puedes aceptar, rechazar o configurar las categorías opcionales desde el banner y cambiar tu elección mediante «Configurar cookies», al pie de cualquier página. Seguir navegando no equivale a aceptar. El rechazo no impide consultar los contenidos ni contactar con la clínica.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "El usuario tiene la posibilidad de configurar su navegador para ser alertado de la recepción de cookies y para impedir su instalación en su equipo. Por favor, consulte las instrucciones de su navegador para ampliar esta información.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Política de enlaces",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Desde el sitio web, es posible que se redirija a contenidos de terceros sitios web. Dado que el RESPONSABLE no puede controlar siempre los contenidos introducidos por terceros en sus respectivos sitios web, no asume ningún tipo de responsabilidad respecto a dichos contenidos. En todo caso, procederá a la retirada inmediata de cualquier contenido que pudiera contravenir la legislación nacional o internacional, la moral o el orden público, procediendo a la retirada inmediata de la redirección a dicho sitio web, poniendo en conocimiento de las autoridades competentes el contenido en cuestión.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "El RESPONSABLE no se hace responsable de la información y contenidos almacenados, a título enunciativo pero no limitativo, en foros, chats, generadores de blogs, comentarios, redes sociales o cualquier otro medio que permita a terceros publicar contenidos de forma independiente en la página web del RESPONSABLE. Sin embargo, y en cumplimiento de lo dispuesto en los artículos 11 y 16 de la LSSICE, se pone a disposición de todos los usuarios, autoridades y fuerzas de seguridad, colaborando de forma activa en la retirada o, en su caso, bloqueo de todos aquellos contenidos que puedan afectar o contravenir la legislación nacional o internacional, los derechos de terceros o la moral y el orden público. En caso de que el usuario considere que existe en el sitio web algún contenido que pudiera ser susceptible de esta clasificación, se ruega lo notifique de forma inmediata al administrador del sitio web.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Direcciones IP",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Los servidores del sitio web podrán detectar de manera automática la dirección IP y el nombre de dominio utilizados por el usuario. Una dirección IP es un número asignado automáticamente a un ordenador cuando este se conecta a Internet. Toda esta información se registra en un fichero de actividad del servidor que permite el posterior procesamiento de los datos con el fin de obtener mediciones únicamente estadísticas que permitan conocer el número de impresiones de páginas, el número de visitas realizadas a los servidores web, el orden de visitas, el punto de acceso, etc.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "LEY APLICABLE Y JURISDICCIÓN",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Para la resolución de todas las controversias o cuestiones relacionadas con el presente sitio web o de las actividades en él desarrolladas, será de aplicación la legislación española, a la que se someten expresamente las partes, siendo competentes para la resolución de todos los conflictos derivados o relacionados con su uso los Juzgados y Tribunales del domicilio del USUARIO o el lugar del cumplimiento de la obligación.",
+              "type": "text"
+            }
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "ortodoncia-fija",
+      "title": "Ortodoncia con brackets",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Cómo funciona un aparato fijo"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Los brackets se adhieren a los dientes y se conectan mediante un arco. Los ajustes permiten aplicar fuerzas controladas a lo largo del tratamiento."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "La valoración inicial define si esta opción se adapta a tu mordida o si conviene otra. La duración y las citas dependen de los movimientos previstos y de la respuesta individual."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Preparar la boca para el tratamiento"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Antes de colocar el aparato, hay que revisar dientes y encías. Comenta los golpes previos, las restauraciones y cualquier molestia."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El estudio puede incluir fotografías, radiografías o registros de la mordida cuando estén indicados. Pide una explicación de los objetivos en palabras que entiendas."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Higiene y alimentación con brackets"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Solicita una demostración para limpiar alrededor del aparato."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Pregunta cómo acceder a los espacios entre dientes y bajo el arco."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Consulta qué alimentos pueden romper o despegar las piezas."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Mantén las revisiones dentales además de los ajustes de ortodoncia."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Después de retirar el aparato"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Los dientes pueden volver a moverse. Los retenedores y las revisiones ayudan a mantener su posición."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Aclara la pauta de uso, la limpieza y las reposiciones. Si un retenedor deja de ajustar, no lo fuerces: pide una valoración."
+            }
+          ]
+        }
+      ],
+      "backgroundImage": {
+        "url": "/content/media/Foto_Banner_Blog_20d3d4ea8f.webp",
+        "alternativeText": "Foto Banner Blog.png",
+        "sourceUrl": "/uploads/Foto_Banner_Blog_20d3d4ea8f.png"
+      },
+      "images": []
+    },
+    {
+      "slug": "politica-privacidad",
+      "title": "Política de Privacidad",
+      "content": [
+        {
+          "type": "heading",
+          "level": 1,
+          "children": [
+            {
+              "text": "Política de privacidad",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "INFORMACIÓN AL USUARIO",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Para qué tratamos tus datos personales?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El formulario permite enviar una consulta a la clínica."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Durante cuánto tiempo guardaremos tus datos personales?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Se conservarán durante no más tiempo del necesario para mantener el fin del tratamiento o existan prescripciones legales que dictaminen su custodia y cuando ya no sea necesario para ello, se suprimirán con medidas de seguridad adecuadas para garantizar la anonimización de los datos o la destrucción total de los mismos.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Cuáles son tus derechos?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Los derechos que asisten al USUARIO son:",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "•\tDerecho a retirar el consentimiento en cualquier momento.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "•\tDerecho de acceso, rectificación, portabilidad y supresión de sus datos, y de limitación u oposición a su tratamiento.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "•\tDerecho a presentar una reclamación ante la autoridad de control (www.aepd.es) si considera que el tratamiento no se ajusta a la normativa vigente.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "CARÁCTER OBLIGATORIO O FACULTATIVO DE LA INFORMACIÓN FACILITADA POR EL USUARIO",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El formulario solicita nombre, correo electrónico y mensaje. El teléfono es opcional. Los campos obligatorios están marcados con un asterisco."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Google AdSense y otros proveedores de publicidad pueden recibir información técnica y de navegación para seleccionar, entregar, limitar y medir anuncios. La información se tratará conforme a las preferencias de consentimiento del usuario y a la política de privacidad de Google: https://policies.google.com/privacy.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "",
+              "type": "text"
+            }
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "politica-cookies",
+      "title": "Política de Cookies",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "En www.terranovaclinicadental.es utilizamos almacenamiento local para recordar tu elección de privacidad. Los servicios opcionales solo se cargan cuando das tu permiso."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Puedes aceptar, rechazar o configurar las opciones sin que tu decisión te impida consultar los contenidos, la dirección o los datos de contacto de la clínica."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "1. ¿Qué son las cookies y el almacenamiento local?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Las cookies son pequeños archivos que un sitio guarda en tu navegador. El almacenamiento local permite guardar información en ese mismo navegador sin enviarla automáticamente al servidor en cada visita. Ambos pueden utilizarse para recordar preferencias o para otros fines; por eso distinguimos los servicios necesarios de los opcionales."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "2. Contacto de la clínica"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Nombre de la clínica: Terranova Clinica Dental"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Dirección de la clínica: Calle Alcalá, 573, 28022 Madrid"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Correo electrónico: terranovadental573@gmail.com"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Teléfono: 913 20 12 21"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "3. Almacenamiento y servicios utilizados"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "3.1 Preferencias necesarias"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "La clave terranova.consent.v1 del almacenamiento local guarda las categorías que has elegido, la versión de esas preferencias y las fechas de elección y caducidad. Se conserva durante 180 días y no se utiliza para analizar tu navegación ni mostrar publicidad. No guardamos aquí el contenido del formulario ni datos de salud."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Si tu navegador impide guardar la elección, la aplicamos durante la visita y los servicios opcionales permanecen bloqueados en ausencia de un permiso válido. Podemos guardar un rechazo en el almacenamiento de sesión, con la clave terranova.consent.session-denial, para evitar recuperar una autorización anterior que no se haya podido actualizar."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "3.2 Análisis de visitas con Google Analytics"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Cuando Google Analytics está configurado y aceptas la categoría «Análisis», se carga su código para medir las visitas y el uso del sitio. Antes de tu permiso no se carga este servicio ni se envían solicitudes de medición de Analytics, tampoco con fines de medición sin cookies."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Analytics puede crear cookies propias como _ga y _ga_<identificador>, que distinguen navegadores y sesiones. La configuración de esta web limita su duración a 180 días y no renueva ese plazo en cada visita. Se desactivan las señales de Google y las señales de personalización publicitaria de Analytics."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "3.3 Mapas de Google"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "El mapa interactivo de Google Maps está bloqueado hasta que aceptas la categoría «Mapas de Google» o pulsas «Permitir Google Maps». Este último botón autoriza únicamente los mapas: no activa el análisis de visitas ni la publicidad."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Al cargar el mapa, Google recibe información técnica, incluida tu dirección IP, y puede utilizar sus propias cookies y tecnologías de almacenamiento. Esta categoría también permite cargar imágenes de perfil de reseñas de Google cuando estén disponibles; sin permiso se muestran iniciales locales. Su funcionamiento y conservación dependen de Google y de las preferencias de tu navegador o cuenta. El enlace «Cómo llegar» abre Google Maps fuera de esta web, bajo las condiciones de ese servicio."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "3.4 Publicidad de Google AdSense"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Google AdSense solo puede cargarse cuando la publicidad está habilitada en el sitio, das permiso para esa categoría y la integración de una plataforma de consentimiento certificada comunica las autorizaciones necesarias. El banner de esta web no sustituye el mensaje de privacidad de esa plataforma. Si no están presentes esos permisos, no cargamos el código de AdSense."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Google y sus socios pueden utilizar cookies e identificadores para seleccionar, mostrar y medir anuncios. Las opciones de publicidad de Google también se gestionan en el mensaje de privacidad de su plataforma cuando esté disponible."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "4. Cómo aceptar, rechazar o cambiar tu elección"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "En el banner puedes pulsar «Aceptar todas», «Rechazar opcionales» o «Configurar». Las categorías opcionales están desactivadas inicialmente. Desplazarte por la página, seguir navegando o cerrar la configuración sin guardar no equivale a aceptar."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Puedes abrir «Configurar cookies» al pie de cualquier página y en esta política para guardar una selección diferente o rechazar todos los servicios opcionales. La retirada se aplica a los servicios de esta web y elimina las cookies propias de seguimiento que sean accesibles desde el navegador. Cuando hace falta detener una biblioteca de seguimiento ya cargada, se vuelve a cargar la página."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "No podemos borrar desde este dominio las cookies que pertenezcan a dominios de terceros ni deshacer datos enviados mientras tu permiso estaba activo. Puedes gestionar esas cookies y datos desde tu navegador y las herramientas del proveedor."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "5. Duración de tu elección"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Recordamos tu elección durante 180 días en este navegador. Leerla en una visita posterior no amplía el plazo. Al caducar, eliminarse o cambiar la versión de las preferencias, los servicios opcionales vuelven a estar bloqueados y se solicita una nueva elección."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "6. Información de Google y opciones del navegador"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Los servicios de Google pueden tratar datos fuera de tu país. Puedes consultar su información sobre el tratamiento de datos, conservación y transferencias internacionales en https://policies.google.com/privacy y sobre sus cookies en https://policies.google.com/technologies/cookies."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "También puedes permitir, bloquear o eliminar cookies y datos de sitios desde las opciones de privacidad de tu navegador. Al borrar las preferencias de esta web, el banner volverá a aparecer."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "7. Cambios en esta política"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Esta política debe actualizarse si cambian los servicios o sus finalidades. Si cambian las finalidades para las que se solicita permiso, se pedirá una nueva elección antes de activar los servicios afectados."
+            }
+          ]
+        }
+      ],
+      "images": []
+    }
+  ]
+}
