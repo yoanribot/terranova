@@ -28,6 +28,8 @@ const OLD_URLS: Record<string, string> = {
   "/aviso-legal": "/terminos/aviso-legal/",
   "/privacidad": "/terminos/politica-privacidad/",
   "/cookies": "/terminos/politica-cookies/",
+  // Página retirada (dic 2026): seguía saliendo en Google bajo la portada
+  "/informacion-editorial": "/urgencias-dentales/",
 };
 
 const nextConfig: NextConfig = {

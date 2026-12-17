@@ -7,7 +7,7 @@ import styles from "./Footer.module.css";
 import { CookieSettingsButton } from "@/components/CookieConsent/ConsentProvider";
 
 type Props = { title: string; socials: Array<Link>; location: LocationSection };
-const usefulLinks = [{href:"/servicios",label:"Todos los tratamientos"},{href:"/pacientes",label:"Prepara tu visita"},{href:"/informacion-editorial",label:"Responsabilidad y fuentes"}];
+const usefulLinks = [{href:"/servicios",label:"Todos los tratamientos"},{href:"/pacientes",label:"Prepara tu visita"}];
 const legalLinks = [{href:"/terminos",label:"Información legal"},{href:"/terminos/aviso-legal",label:"Aviso legal"},{href:"/terminos/politica-privacidad",label:"Privacidad"},{href:"/terminos/politica-cookies",label:"Cookies"}];
 
 export default function Footer({ title, socials, location }: Props) {
