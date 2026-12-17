@@ -1,22 +1,17 @@
 import type { MetadataRoute } from "next";
-import { getLegalPages, getServices } from "@/lib/content";
+import siteRoutes from "@/site/routes.json";
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL || "https://www.terranovaclinicadental.es";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const services = getServices().map(({ slug }) => ({
-    url: new URL(`/servicios/${slug}`, siteUrl).toString(),
-  }));
-
-  const legalPages = getLegalPages().map(({ slug }) => ({
-    url: new URL(`/terminos/${slug}`, siteUrl).toString(),
-  }));
+  // Páginas nuevas (landing/site/routes.json): la portada primero
+  const pages = Object.keys(siteRoutes)
+    .sort((a, b) => (a === "/" ? -1 : b === "/" ? 1 : a.localeCompare(b)))
+    .map(path => ({ url: new URL(path, siteUrl).toString() }));
 
   return [
-    { url: new URL("/", siteUrl).toString() },
-    ...["/pacientes", "/informacion-editorial", "/servicios", "/terminos"].map(path => ({ url: new URL(path, siteUrl).toString() })),
-    ...services,
-    ...legalPages,
+    ...pages,
+    { url: new URL("/informacion-editorial/", siteUrl).toString() },
   ];
 }

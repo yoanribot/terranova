@@ -5,15 +5,18 @@ import { z } from "zod";
 export const runtime = "nodejs";
 
 const contactSchema = z.object({
-  name: z.string().min(1).max(32),
-  phone: z.string().min(7).max(40),
+  name: z.string().min(1).max(80),
+  // En el formulario de las páginas nuevas el teléfono es opcional
+  phone: z.union([z.string().min(7).max(40), z.literal("")]).optional(),
   email: z.string().email().max(100),
   message: z.string().min(10).max(500),
   time: z.array(z.string()).optional(),
   day: z.array(z.string()).optional(),
+  // Campo trampa anti-spam: las personas no lo ven ni lo rellenan
+  website: z.string().max(200).optional(),
 });
 
-const DEFAULT_RECIPIENTS = "y.ribot13@gmail.com";
+const DEFAULT_RECIPIENTS = "terranovadental573@gmail.com";
 
 function escapeHtml(value: string) {
   return value
@@ -42,7 +45,12 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  const { name, phone, email, message, time, day } = parsed.data;
+  if (parsed.data.website) {
+    return NextResponse.json({ status: "OK" });
+  }
+
+  const { name, email, message, time, day } = parsed.data;
+  const phone = parsed.data.phone || "No indicado";
   const fromAddress = email;
   const recipients = splitEmails(
     process.env.CONTACT_EMAIL || DEFAULT_RECIPIENTS,
@@ -68,6 +76,7 @@ export async function POST(request: NextRequest) {
   const mail = {
     from: recipients[0], // Use the first recipient as the "from" address for better deliverability
     to: recipients,
+    replyTo: email,
     subject: "WEB Terranova - Nuevo mensaje de contacto",
     text: `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nHorarios: ${time?.join(", ") ?? "No indicado"}\nDias: ${day?.join(", ") ?? "No indicado"}\nMessage: ${message}`,
     html: `
