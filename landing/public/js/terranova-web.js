@@ -41,6 +41,19 @@
     document.head.appendChild(s);
   }
 
+  /* ---------- Medir contactos en Analytics (solo si el visitante aceptó las cookies de análisis) ---------- */
+  function track(name, params) {
+    if (gaLoaded && typeof window.gtag === "function") window.gtag("event", name, params || {});
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a) return;
+    var href = a.getAttribute("href") || "";
+    var donde = a.classList.contains("tn-wa") ? "boton_flotante" : (a.closest("header") ? "cabecera" : (a.closest("footer") ? "pie" : "contenido"));
+    if (/^tel:/i.test(href)) track("clic_telefono", { ubicacion: donde });
+    else if (/(wa\.me|api\.whatsapp\.com|whatsapp\.com\/send)/i.test(href)) track("clic_whatsapp", { ubicacion: donde });
+  }, true);
+
   /* ---------- Mapa de Google (solo con permiso) ---------- */
   function loadMaps() {
     document.querySelectorAll(".mapa-diferido").forEach(function (box) {
@@ -159,6 +172,7 @@
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
         .then(function (res) {
           if (res.ok) {
+            track("formulario_contacto");
             msg.className += " ok"; msg.textContent = "¡Gracias! Hemos recibido tu mensaje y te responderemos lo antes posible.";
             form.reset();
           } else {
