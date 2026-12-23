@@ -49,7 +49,7 @@
     var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
     if (!a) return;
     var href = a.getAttribute("href") || "";
-    var donde = a.classList.contains("tn-wa") ? "boton_flotante" : (a.closest("header") ? "cabecera" : (a.closest("footer") ? "pie" : "contenido"));
+    var donde = a.closest(".tnwa-barra") ? "barra_movil" : a.closest("#tnwa") ? "ventana_whatsapp" : (a.closest("header") ? "cabecera" : (a.closest("footer") ? "pie" : "contenido"));
     if (/^tel:/i.test(href)) track("clic_telefono", { ubicacion: donde });
     else if (/(wa\.me|api\.whatsapp\.com|whatsapp\.com\/send)/i.test(href)) track("clic_whatsapp", { ubicacion: donde });
   }, true);
@@ -80,11 +80,7 @@
     + ".mapa-diferido{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;height:290px;background:#EEF4F4;color:#3E5E60;text-align:center;padding:20px;font-size:14px}"
     + ".mapa-diferido button{font:inherit;font-weight:600;border:0;border-radius:999px;background:#14858A;color:#fff;padding:10px 18px;cursor:pointer}"
     + ".tn-form-msg{margin-top:12px;font-size:14px;border-radius:10px;padding:10px 12px}.tn-form-msg.ok{background:#E7F4F4;color:#0F6E73}.tn-form-msg.err{background:#FDECEC;color:#9B2C2C}"
-    + ".flegal .tn-ck-open{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer}.flegal .tn-ck-open:hover{color:#fff}"
-    /* Botón flotante de WhatsApp (el mismo de la web anterior); se oculta mientras está abierto el aviso de cookies */
-    + ".tn-wa{position:fixed;right:1.25rem;bottom:1.25rem;z-index:45;display:flex;align-items:center;justify-content:center;gap:.6rem;background:#285d3d;color:#fff;min-height:52px;padding:.75rem 1.1rem;border:2px solid #f7f5ef;border-radius:99px;box-shadow:0 4px 18px #19372d26;font:600 .75rem/1 Manrope,system-ui,sans-serif;text-decoration:none}"
-    + ".tn-wa svg{width:22px;height:22px;flex:none}.tn-wa:hover{background:#1c4a2e;color:#fff}body:has(.tn-ck) .tn-wa{visibility:hidden}"
-    + "@media(max-width:600px){.tn-wa{width:50px;height:50px;padding:0;right:.9rem;bottom:.9rem}.tn-wa span{display:none}}@media print{.tn-wa{display:none}}";
+    + ".flegal .tn-ck-open{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer}.flegal .tn-ck-open:hover{color:#fff}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
   var banner = null;
@@ -140,15 +136,136 @@
     initForm();
   }
 
-  /* ---------- Botón flotante de WhatsApp ---------- */
+  /* ---------- WhatsApp: ventana (ordenador) y barra fija (móvil) ----------
+     Se oculta mientras está abierto el aviso de cookies.
+     Los días de cierre se cambian en CIERRES; el horario, en HORARIO. */
+  var CSS_WA = [
+    '#tnwa{position:fixed;right:20px;bottom:20px;z-index:45;font-family:Manrope,system-ui,"Segoe UI",sans-serif;color:#10282b}',
+    '#tnwa *{box-sizing:border-box}',
+    '#tnwa svg{flex:none}',
+    'body:has(.tn-ck) #tnwa{visibility:hidden}',
+    '#tnwa [hidden]{display:none!important}',
+    '#tnwa button,#tnwa a{font-family:inherit;cursor:pointer}',
+    '#tnwa :focus-visible{outline:3px solid #7fe3dc;outline-offset:2px}',
+    '.tnwa-btn{display:flex;align-items:center;justify-content:center;width:60px;height:60px;margin-left:auto;border:0;border-radius:50%;background:#14797e;color:#fff;box-shadow:0 6px 20px rgba(14,47,50,.35)}',
+    '.tnwa-btn:hover{background:#0f6266}',
+    '.tnwa-panel{width:min(360px,calc(100vw - 32px));max-height:calc(100vh - 120px);overflow:auto;margin-bottom:14px;background:#fff;border-radius:18px;box-shadow:0 14px 44px rgba(14,47,50,.3)}',
+    '.tnwa-cab{display:flex;align-items:center;gap:12px;padding:16px;background:#0e2f32;color:#fff}',
+    '.tnwa-cab svg{flex:none}',
+    '.tnwa-cab strong{display:block;font-size:16px}',
+    '.tnwa-est{font-size:13px;color:#d5e8e8}',
+    '.tnwa-x{margin-left:auto;flex:none;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#fff;font-size:26px;line-height:1}',
+    '.tnwa-x:hover{background:rgba(255,255,255,.14)}',
+    '.tnwa-cuerpo{padding:18px 16px 16px;background:#eef4f4}',
+    '.tnwa-msg{margin:0 0 14px;padding:13px 15px;background:#fff;border-radius:4px 14px 14px 14px;font-size:16px;line-height:1.5}',
+    '.tnwa-ops{display:grid;gap:8px}',
+    '.tnwa-ops a,.tnwa-ops button{display:block;width:100%;padding:12px 15px;border:1.5px solid #14797e;border-radius:12px;background:#fff;color:#0f6266;font-size:15px;font-weight:700;line-height:1.3;text-align:left;text-decoration:none}',
+    '.tnwa-ops a:hover,.tnwa-ops button:hover{background:#dff0f0}',
+    '.tnwa-ops .tnwa-pral{background:#14797e;color:#fff}',
+    '.tnwa-ops .tnwa-pral:hover{background:#0f6266}',
+    '.tnwa-nota{margin:14px 0 0;font-size:12.5px;line-height:1.45;color:#46605f}',
+    '.tnwa-nota a{color:#0f6266}',
+    '.tnwa-barra{display:none}',
+    '@media(max-width:600px){',
+    '#tnwa{left:0;right:0;bottom:0}',
+    '.tnwa-btn{display:none}',
+    '.tnwa-panel{margin:0 auto 10px;max-height:calc(100vh - 110px)}',
+    '.tnwa-barra{display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-radius:18px 18px 0 0;box-shadow:0 -4px 20px rgba(14,47,50,.22)}',
+    '.tnwa-barra a,.tnwa-barra button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;padding:4px;border:0;border-radius:12px;background:#dff0f0;color:#0f6266;font-size:12.5px;font-weight:700;text-decoration:none;flex:0 0 76px}',
+    '.tnwa-barra .tnwa-bcita{flex:1;gap:1px;background:#14797e;color:#fff;font-size:16px}',
+    '.tnwa-bcita{text-align:center}',
+    '.tnwa-bcita small{font-size:12px;font-weight:500}',
+    '@media(max-width:350px){.tnwa-bcita small{display:none}}',
+    'footer{padding-bottom:calc(100px + env(safe-area-inset-bottom))!important}',
+    'body:has(.burger[aria-expanded=true]) #tnwa{display:none}',
+    '}',
+    '@media print{#tnwa{display:none}}'
+  ].join('');
+  var HTML_WA = [
+    '  <div class="tnwa-panel" id="tnwa-panel" role="dialog" aria-label="Escríbenos por WhatsApp" hidden>',
+    '    <div class="tnwa-cab">',
+    '      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.4A8.6 8.6 0 1 1 8 19.3z"/><path d="M8.5 10.5h7M8.5 13.5h4.5" stroke-linecap="round"/></svg>',
+    '      <div><strong>Terranova Clínica Dental</strong><span class="tnwa-est"></span></div>',
+    '      <button class="tnwa-x" type="button" aria-label="Cerrar">×</button>',
+    '    </div>',
+    '    <div class="tnwa-cuerpo">',
+    '      <div data-paso="inicio">',
+    '        <p class="tnwa-msg">¡Hola! 👋 ¿En qué podemos ayudarte? Tu primera visita es gratuita.</p>',
+    '        <div class="tnwa-ops">',
+    '          <a class="tnwa-pral" data-texto="Hola, me gustaría pedir cita para una primera visita.">Pedir cita</a>',
+    '          <a data-texto="Hola, tengo una duda sobre un tratamiento.">Tengo una duda</a>',
+    '          <button type="button" data-ir="urgencia">Es una urgencia</button>',
+    '        </div>',
+    '      </div>',
+    '      <div data-paso="urgencia" hidden>',
+    '        <p class="tnwa-msg" id="tnwa-urg"></p>',
+    '        <div class="tnwa-ops">',
+    '          <a class="tnwa-pral" href="tel:+34913201221">Llamar al 913 201 221</a>',
+    '          <a data-texto="Hola, tengo una urgencia dental.">Escribir por WhatsApp</a>',
+    '          <button type="button" data-ir="inicio">Volver</button>',
+    '        </div>',
+    '      </div>',
+    '      <p class="tnwa-nota">Se abrirá WhatsApp con el mensaje escrito. No envíes radiografías ni datos médicos. <a href="/terminos/politica-privacidad/" target="_blank" rel="noopener">Privacidad</a></p>',
+    '    </div>',
+    '  </div>',
+    '  <button class="tnwa-btn" type="button" aria-label="Escríbenos por WhatsApp" aria-expanded="false" aria-controls="tnwa-panel">',
+    '    <svg width="31" height="31" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.100-.2.2-.3.2-.6.1-.3-.1-1.300-.5-2.400-1.500-.9-.8-1.500-1.800-1.700-2.100-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C10 9 9.400 7.500 9.200 6.900c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.500s1.100 2.900 1.200 3.100c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.6-.1 1.800-.7 2-1.400.2-.7.2-1.300.2-1.400-.1-.2-.3-.3-.7-.4zM12 21.800c-1.800 0-3.500-.5-5-1.400l-.4-.2-3.700 1 1-3.600-.2-.4A9.800 9.800 0 1 1 12 21.800zM20.400 3.500A11.800 11.800 0 0 0 1.800 17.700L.1 23.900l6.300-1.700a11.800 11.800 0 0 0 14-18.700z"/></svg>',
+    '  </button>',
+    '  <div class="tnwa-barra" role="group" aria-label="Contacto rápido">',
+    '    <a href="tel:+34913201221"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.900v3a2 2 0 0 1-2.200 2 19.800 19.800 0 0 1-8.600-3.100 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.800.7a2 2 0 0 1 1.700 2z"/></svg>Llamar</a>',
+    '    <button class="tnwa-bwa" type="button" aria-expanded="false" aria-controls="tnwa-panel"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.100-.2.2-.3.2-.6.1-.3-.1-1.300-.5-2.400-1.500-.9-.8-1.500-1.800-1.700-2.100-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C10 9 9.400 7.500 9.200 6.900c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.500s1.100 2.900 1.200 3.100c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.6-.1 1.800-.7 2-1.400.2-.7.2-1.300.2-1.400-.1-.2-.3-.3-.7-.4zM12 21.800c-1.800 0-3.500-.5-5-1.400l-.4-.2-3.700 1 1-3.600-.2-.4A9.800 9.800 0 1 1 12 21.800zM20.400 3.500A11.800 11.800 0 0 0 1.800 17.700L.1 23.900l6.300-1.700a11.800 11.800 0 0 0 14-18.700z"/></svg>WhatsApp</button>',
+    '    <a class="tnwa-bcita" href="#contacto">Pide tu cita<small>Primera visita gratuita</small></a>',
+    '  </div>'
+  ].join('');
   function addWhatsApp() {
-    if (document.querySelector(".tn-wa")) return;
-    var a = document.createElement("a");
-    a.className = "tn-wa"; a.href = "https://wa.me/34659376232";
-    a.target = "_blank"; a.rel = "noopener noreferrer";
-    a.setAttribute("aria-label", "Contactar con Terranova por WhatsApp, se abre en otra pestaña");
-    a.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2s.2-1.1.1-1.2-.2-.2-.4-.3z"/></svg><span>WhatsApp</span>';
-    document.body.appendChild(a);
+    if (document.getElementById("tnwa")) return;
+    var st = document.createElement("style"); st.textContent = CSS_WA; document.head.appendChild(st);
+    /* --- Datos que se pueden cambiar --- */
+    var TELEFONO='34659376232', ESPERA=8000;
+    var HORARIO={1:[[600,840],[960,1200]],2:[[600,840],[960,1200]],3:[[600,840],[960,1200]],4:[[600,840],[960,1200]],5:[[600,840],[960,1200]],6:[[600,840]]}; // minutos: 600 = 10:00
+    var CIERRES=[ // primer día, último día, cuándo se vuelve
+      ['2026-12-24','2026-12-27','el lunes 28 de diciembre'],
+      ['2026-12-31','2027-01-06','el día 7 de enero']
+    ];
+    /* ----------------------------------- */
+    var r=document.createElement('div');r.id='tnwa';r.innerHTML=HTML_WA;document.body.appendChild(r);
+    var q=function(s){return r.querySelector(s)};
+    var panel=q('#tnwa-panel'),btn=q('.tnwa-btn'),barraWa=q('.tnwa-bwa'),movil=matchMedia('(max-width:600px)'),reloj;
+    function visto(v){try{if(v)sessionStorage.setItem('tnwa','1');return sessionStorage.getItem('tnwa')}catch(e){return null}}
+    function ahora(){
+      var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+      return {f:p.year+'-'+p.month+'-'+p.day,m:+p.hour*60+ +p.minute};
+    }
+    function cierre(){var f=ahora().f;return CIERRES.filter(function(c){return f>=c[0]&&f<=c[1]})[0]}
+    function abierto(){
+      var h=ahora();
+      return !cierre()&&(HORARIO[new Date(h.f+'T12:00:00Z').getUTCDay()]||[]).some(function(t){return h.m>=t[0]&&h.m<t[1]});
+    }
+    function estado(a){
+      var c=cierre();
+      var tel=q('a[href^="tel:"]');tel.hidden=!a;tel.nextElementSibling.classList.toggle('tnwa-pral',!a); // cerrado: no se ofrece llamar
+      q('.tnwa-est').textContent=a?'Abierto ahora':c?'Cerrado por Navidad. Volvemos '+c[2]:'Cerrado. Te respondemos en cuanto abramos';
+      q('#tnwa-urg').textContent=a?'Si tienes dolor, un golpe o un diente roto, lo más rápido es llamarnos.':(c?'Cerrado por Navidad. Volvemos '+c[2]+'. Déjanos un mensaje y te respondemos a la vuelta.':'Ahora la clínica está cerrada. Déjanos un mensaje y te respondemos en cuanto abramos.')+' Si tienes dificultad para respirar o un sangrado que no para, llama al 112.';
+    }
+    function paso(n){r.querySelectorAll('[data-paso]').forEach(function(d){d.hidden=d.dataset.paso!==n})}
+    function abrir(foco){clearTimeout(reloj);estado(abierto());paso('inicio');panel.hidden=false;marca('true');if(foco)q('.tnwa-x').focus()}
+    function cerrar(){clearTimeout(reloj);visto(true);panel.hidden=true;marca('false')}
+    function marca(v){btn.setAttribute('aria-expanded',v);barraWa.setAttribute('aria-expanded',v)}
+    function volver(){(movil.matches?barraWa:btn).focus()}
+    function cookies(){return !!document.querySelector('.tn-ck')}
+    function programar(){clearTimeout(reloj);reloj=setTimeout(function(){
+      // No salir encima del aviso de cookies: se espera a que el paciente responda
+      if(cookies())return programar();
+      if(!movil.matches)abrir(false); // en el móvil está la barra: no se abre sola
+    },ESPERA)}
+    r.querySelectorAll('[data-texto]').forEach(function(a){a.href='https://wa.me/'+TELEFONO+'?text='+encodeURIComponent(a.dataset.texto);a.target='_blank';a.rel='noopener';a.addEventListener('click',cerrar)});
+    r.querySelectorAll('[data-ir]').forEach(function(b){b.addEventListener('click',function(){paso(b.dataset.ir);q('[data-paso="'+b.dataset.ir+'"] .tnwa-pral:not([hidden])').focus()})});
+    [btn,barraWa].forEach(function(b){b.addEventListener('click',function(){panel.hidden?abrir(true):cerrar()})});
+    if(!document.getElementById('contacto'))q('.tnwa-bcita').href='/#contacto'; // páginas sin formulario: al de la portada
+    q('.tnwa-bcita').addEventListener('click',cerrar);
+    q('.tnwa-x').addEventListener('click',function(){cerrar();volver()});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!panel.hidden){cerrar();volver()}});
+    if(!visto())programar();
   }
 
   /* ---------- Formulario de contacto ---------- */
