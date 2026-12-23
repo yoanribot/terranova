@@ -300,6 +300,12 @@ details p{padding:0 0 15px;color:var(--tx2);font-size:14.5px}
 .ct-form button{font:inherit;border:0;cursor:pointer}
 footer{background:#0A2224;border-top:1px solid #1D4446}
 @media(max-width:900px){.ct-top,.ct-grid,.ct-form .row{grid-template-columns:1fr}.ct-form{padding:24px 20px}}
+/* Móvil: que nada se salga del ancho de la pantalla */
+@media(max-width:600px){
+.tec,.tri3,.pasos{grid-template-columns:minmax(0,1fr)!important}
+.hero,.g2{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:340px){h1{font-size:31px!important}}
 </style>
 <script src="/js/terranova-web.js" defer data-ga="__GA_ID__"></script>
 </head>

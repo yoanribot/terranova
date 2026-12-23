@@ -243,6 +243,13 @@ details p{padding:0 0 15px;color:var(--tx2);font-size:14.5px}
 .lg-cards a:hover{border-color:var(--t);box-shadow:0 10px 26px rgba(14,47,49,.08)}
 .lg-cards h2{font-size:19px;margin-bottom:6px}.lg-cards p{color:var(--tx2);font-size:14.5px}.lg-cards span{display:inline-block;margin-top:12px;color:var(--t);font-weight:600;font-size:14px}
 @media(max-width:900px){.lg{grid-template-columns:1fr;gap:20px;padding-top:24px}.lg aside{position:static}.ficha,.lg-cards{grid-template-columns:1fr}}
+/* Móvil: que nada se salga del ancho de la pantalla */
+@media(max-width:600px){
+.tec,.tri3,.pasos{grid-template-columns:minmax(0,1fr)!important}
+.hero,.g2,.lg{grid-template-columns:minmax(0,1fr)}
+.lg article a{overflow-wrap:anywhere}
+}
+@media(max-width:340px){h1{font-size:31px!important}}
 </style>
 <script src="/js/terranova-web.js" defer data-ga="__GA_ID__"></script>
 </head>

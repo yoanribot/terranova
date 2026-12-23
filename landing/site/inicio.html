@@ -470,6 +470,14 @@ details p{padding:0 0 15px;color:var(--tx2);font-size:14.5px}
 .ct-form button{font:inherit;border:0;cursor:pointer}
 footer{background:#0A2224;border-top:1px solid #1D4446}
 @media(max-width:900px){.ct-top,.ct-grid,.ct-form .row{grid-template-columns:1fr}.ct-form{padding:24px 20px}}
+/* Móvil: que nada se salga del ancho de la pantalla */
+@media(max-width:600px){
+.tec,.tri3,.pasos{grid-template-columns:minmax(0,1fr)!important}
+.hero,.g2{grid-template-columns:minmax(0,1fr)}
+.tmini{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tmini a{overflow-wrap:anywhere}
+}
+@media(max-width:340px){h1{font-size:31px!important}}
 </style>
 <script type="application/ld+json" id="ld-dentist">{"@context": "https://schema.org", "@type": "Dentist", "name": "Terranova Clínica Dental", "url": "https://www.terranovaclinicadental.es/", "image": "https://www.terranovaclinicadental.es/img/og/inicio.jpg", "logo": "https://www.terranovaclinicadental.es/apple-touch-icon.png", "telephone": "+34913201221", "email": "terranovadental573@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Calle de Alcalá 573, Local", "addressLocality": "Madrid", "addressRegion": "Madrid", "postalCode": "28022", "addressCountry": "ES"}, "areaServed": ["San Blas-Canillejas", "Canillejas", "Las Rosas", "Ciudad Lineal", "Hortaleza", "Barajas"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "16:00", "closes": "20:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "14:00"}], "paymentAccepted": "Efectivo, tarjeta, Bizum, transferencia bancaria", "sameAs": ["https://www.instagram.com/terranova_clinica_dental/", "https://www.facebook.com/people/Terranova-Cl%C3%ADnica-Dental/61588181554038/", "https://www.doctoralia.es/clinicas/terranova-clinica-dental"]}</script>
 <script src="/js/terranova-web.js" defer data-ga="__GA_ID__"></script>
