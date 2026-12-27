@@ -351,7 +351,7 @@ footer{background:#0A2224;border-top:1px solid #1D4446}
 <script>
 (function(){
  var b=document.getElementById('barras');
- function f(){ if(b) b.classList.toggle('compacta', window.scrollY>60); }
+ function f(){ if(!b) return; var y=window.scrollY, c=b.classList.contains('compacta'); if(!c && y>120) b.classList.add('compacta'); else if(c && y<20) b.classList.remove('compacta'); }
  addEventListener('scroll',f,{passive:true}); f();
  var mb=document.querySelector('.burger'),mn=document.getElementById('menu');
  if(mb&&mn){mb.addEventListener('click',function(){var o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú');});}
